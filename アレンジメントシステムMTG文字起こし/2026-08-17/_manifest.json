@@ -1,0 +1,39 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-08-17",
+  "meetings": [
+    {
+      "dir": "1401_顔認証とICカードに関するデータ連携打合せ(ALSOK様、クマヒラ様)",
+      "pj": "アレンジメントシステム",
+      "subject": "顔認証とICカードに関するデータ連携打合せ(ALSOK様、クマヒラ様)",
+      "transcript_created_jst": "2026-08-17 14:01",
+      "series_start": "2026-08-17T05:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "shuto.tsuchiya@akariinc.co.jp",
+        "atsushi.taketsuji@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 553
+    },
+    {
+      "dir": "1601_東広島用アレンジメントシステムに関する打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": "東広島用アレンジメントシステムに関する打合せ",
+      "transcript_created_jst": "2026-08-17 16:01",
+      "series_start": "2026-08-17T07:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "atsushi.taketsuji@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "tomoharu.yamamoto_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 1215
+    }
+  ]
+}

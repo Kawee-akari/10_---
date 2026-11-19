@@ -1,0 +1,22 @@
+{
+  "regenerated_at": "2026-09-08T19:07:06.134821+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-09-04",
+  "meetings": [
+    {
+      "dir": "1402_グリーンサイトの操作確認",
+      "pj": "アレンジメントシステム",
+      "subject": "グリーンサイトの操作確認",
+      "transcript_created_jst": "2026-09-04 14:02",
+      "series_start": "2026-09-04T05:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "atsushi.taketsuji_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 730
+    }
+  ]
+}

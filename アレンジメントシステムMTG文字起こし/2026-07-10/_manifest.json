@@ -1,0 +1,23 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-07-10",
+  "meetings": [
+    {
+      "dir": "1505_アレンジメントシステム操作説明",
+      "pj": "アレンジメントシステム",
+      "subject": "アレンジメントシステム操作説明",
+      "transcript_created_jst": "2026-07-10 15:05",
+      "series_start": "2026-07-10T06:00:00Z",
+      "organizer": " <fjt22354@fujita.co.jp>",
+      "organizer_oid": "1b11f473-528b-4050-9e26-d59bfbd49c5d",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "yoshiyuki.goto_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "natsumi.oka_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 866
+    }
+  ]
+}

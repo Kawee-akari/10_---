@@ -1,0 +1,21 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "施策管理ダッシュボード",
+  "day": "2026-08-19",
+  "meetings": [
+    {
+      "dir": "0755_【燈・フジタ】情シス定例会",
+      "pj": "施策管理ダッシュボード",
+      "subject": "【燈・フジタ】情シス定例会",
+      "transcript_created_jst": "2026-08-19 07:55",
+      "series_start": "2026-07-01T06:00:00Z",
+      "organizer": " <fjt22673@fujita.co.jp>",
+      "organizer_oid": "4a913e00-5846-4356-9413-e5775e41adb2",
+      "akari_invitees": [
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "natsumi.oka_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 341
+    }
+  ]
+}

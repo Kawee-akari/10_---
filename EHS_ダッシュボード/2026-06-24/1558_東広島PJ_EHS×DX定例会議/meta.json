@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-09-03T20:42:27.642855+09:00",
+  "require_domain": "akariinc.co.jp",
+  "dir": "1558_東広島PJ_EHS×DX定例会議",
+  "subject": "東広島PJ_EHS×DX定例会議",
+  "transcript_created_jst": "2026-06-24 15:58",
+  "series_start": "2026-06-10T07:00:00Z",
+  "organizer": " <fjt20584@fujita.co.jp>",
+  "organizer_oid": "b7ed42fb-c00e-4cb0-802c-fe2d70993cca",
+  "akari_invitees": [
+    "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+    "yoshiyuki.goto_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+    "yuma.kosaka@akariinc.co.jp"
+  ],
+  "utterances": 367,
+  "pj": "EHS/ダッシュボード"
+}

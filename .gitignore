@@ -1,0 +1,16 @@
+# フジタ全テーマの議事録（2026-11-19 に各テーマから集約）。テキストだけを版管理する
+*.pptx
+*.pdf
+*.xlsx
+*.xls
+*.docx
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.m4a
+*.mp3
+*.wav
+.DS_Store

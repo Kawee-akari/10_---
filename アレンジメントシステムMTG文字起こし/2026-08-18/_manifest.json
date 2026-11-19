@@ -1,0 +1,34 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-08-18",
+  "meetings": [
+    {
+      "dir": "1601_【分科会】東広島用アレンジメントシステムに関する打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": "【分科会】東広島用アレンジメントシステムに関する打合せ",
+      "transcript_created_jst": "2026-08-18 16:01",
+      "series_start": "2026-08-18T07:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp"
+      ],
+      "utterances": 764
+    },
+    {
+      "dir": "1202_車両入退場のデータ連携打合せ(パナソニック様、ヤマト運輸様)",
+      "pj": "アレンジメントシステム",
+      "subject": "車両入退場のデータ連携打合せ(パナソニック様、ヤマト運輸様)",
+      "transcript_created_jst": "2026-08-18 12:02",
+      "series_start": "2026-08-18T03:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 581
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-08-27",
+  "meetings": [
+    {
+      "dir": "1001_東広島用アレンジメントシステムに関する打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": "東広島用アレンジメントシステムに関する打合せ",
+      "transcript_created_jst": "2026-08-27 10:01",
+      "series_start": "2026-08-27T01:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "atsushi.taketsuji_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "tomoharu.yamamoto_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "kawee.sinsomboon_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 634
+    },
+    {
+      "dir": "1500_東広島のアレンジメントシステムに関する打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": "東広島のアレンジメントシステムに関する打合せ",
+      "transcript_created_jst": "2026-08-27 15:00",
+      "series_start": "2026-08-27T06:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 1250
+    },
+    {
+      "dir": "1400_【web】グリーンサイト連携の件",
+      "pj": "アレンジメントシステム",
+      "subject": "【web】グリーンサイト連携の件",
+      "transcript_created_jst": "2026-08-27 14:00",
+      "series_start": "2026-08-27T05:00:00Z",
+      "organizer": " <fjt17685@fujita.co.jp>",
+      "organizer_oid": "355d3fb4-40e4-4f34-a3cd-688c7bdc25b9",
+      "akari_invitees": [
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "natsumi.oka_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 427
+    }
+  ]
+}

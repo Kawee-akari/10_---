@@ -1,0 +1,22 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-07-14",
+  "meetings": [
+    {
+      "dir": "1602_アレンジメントシステムの代替え検討",
+      "pj": "アレンジメントシステム",
+      "subject": "アレンジメントシステムの代替え検討",
+      "transcript_created_jst": "2026-07-14 16:02",
+      "series_start": "2026-07-14T07:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "yoshiyuki.goto_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 496
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-08-02",
+  "meetings": [
+    {
+      "dir": "0908_東広島_アレンジメントシステム　集中討議",
+      "pj": "アレンジメントシステム",
+      "subject": "東広島_アレンジメントシステム　集中討議",
+      "transcript_created_jst": "2026-08-02 09:08",
+      "series_start": "2026-08-02T00:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 1480
+    },
+    {
+      "dir": "1308_東広島_アレンジメントシステム　集中討議",
+      "pj": "アレンジメントシステム",
+      "subject": "東広島_アレンジメントシステム　集中討議",
+      "transcript_created_jst": "2026-08-02 13:08",
+      "series_start": "2026-08-02T00:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "kawee.sinsomboon@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 145
+    }
+  ]
+}

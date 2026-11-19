@@ -1,0 +1,33 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-07-29",
+  "meetings": [
+    {
+      "dir": "1000_【web】リーセントテクノロジーさま打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": "【web】リーセントテクノロジーさま打合せ",
+      "transcript_created_jst": "2026-07-29 10:00",
+      "series_start": "2026-07-29T01:00:00Z",
+      "organizer": " <fjt17685@fujita.co.jp>",
+      "organizer_oid": "355d3fb4-40e4-4f34-a3cd-688c7bdc25b9",
+      "akari_invitees": [
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 868
+    },
+    {
+      "dir": "1501_【web】情シスとの打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": "【web】情シスとの打合せ",
+      "transcript_created_jst": "2026-07-29 15:01",
+      "series_start": "2026-07-29T06:00:00Z",
+      "organizer": " <fjt17685@fujita.co.jp>",
+      "organizer_oid": "355d3fb4-40e4-4f34-a3cd-688c7bdc25b9",
+      "akari_invitees": [
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 776
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "EHS_ダッシュボード",
+  "day": "2026-06-25",
+  "meetings": [
+    {
+      "dir": "1258_第1回：J棟プロジェクトにおけるEHS認定制度プログラムワークショップ",
+      "pj": "EHS/ダッシュボード",
+      "subject": "第1回：J棟プロジェクトにおけるEHS認定制度プログラムワークショップ",
+      "transcript_created_jst": "2026-06-25 12:58",
+      "series_start": "2026-06-25T00:00:00Z",
+      "organizer": " <fjt17583@fujita.co.jp>",
+      "organizer_oid": "94349ac1-ac28-4c63-86e6-ba5d4f6b2b7b",
+      "akari_invitees": [
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 615
+    },
+    {
+      "dir": "0858_第1回：J棟プロジェクトにおけるEHS認定制度プログラムワークショップ",
+      "pj": "EHS/ダッシュボード",
+      "subject": "第1回：J棟プロジェクトにおけるEHS認定制度プログラムワークショップ",
+      "transcript_created_jst": "2026-06-25 08:58",
+      "series_start": "2026-06-25T00:00:00Z",
+      "organizer": " <fjt17583@fujita.co.jp>",
+      "organizer_oid": "94349ac1-ac28-4c63-86e6-ba5d4f6b2b7b",
+      "akari_invitees": [
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 920
+    }
+  ]
+}

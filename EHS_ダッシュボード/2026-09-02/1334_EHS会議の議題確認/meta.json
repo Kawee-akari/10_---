@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-09-03T18:30:16.423575+09:00",
+  "require_domain": "akariinc.co.jp",
+  "dir": "1334_EHS会議の議題確認",
+  "subject": "EHS会議の議題確認",
+  "transcript_created_jst": "2026-09-02 13:34",
+  "series_start": "2026-09-02T04:30:00Z",
+  "organizer": " <fjt22388@fujita.co.jp>",
+  "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+  "akari_invitees": [
+    "kawee.sinsomboon_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+    "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+  ],
+  "utterances": 131,
+  "pj": "EHS/ダッシュボード"
+}

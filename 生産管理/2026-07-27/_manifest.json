@@ -1,0 +1,22 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "生産管理",
+  "day": "2026-07-27",
+  "meetings": [
+    {
+      "dir": "1506_設備積算項目内訳整理",
+      "pj": "生産管理",
+      "subject": "設備積算項目内訳整理",
+      "transcript_created_jst": "2026-07-27 15:06",
+      "series_start": "2026-07-27T06:00:00Z",
+      "organizer": " <fjt18826@fujita.co.jp>",
+      "organizer_oid": "e0744d99-bf78-43ee-a46b-ad846e532bc4",
+      "akari_invitees": [
+        "shoko.yamaguchi@akariinc.co.jp",
+        "yoshiyuki.goto_akariinc.co.jp#ext#@fjt2.onmicrosoft.com",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 626
+    }
+  ]
+}

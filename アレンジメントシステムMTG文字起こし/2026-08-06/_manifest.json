@@ -1,0 +1,23 @@
+{
+  "regenerated_at": "2026-09-07T20:06:23.843349+09:00",
+  "pj": "アレンジメントシステム",
+  "day": "2026-08-06",
+  "meetings": [
+    {
+      "dir": "1402_鍵管理ボックスの連携打合せ",
+      "pj": "アレンジメントシステム",
+      "subject": " 鍵管理ボックスの連携打合せ",
+      "transcript_created_jst": "2026-08-06 14:02",
+      "series_start": "2026-08-06T05:00:00Z",
+      "organizer": " <fjt22388@fujita.co.jp>",
+      "organizer_oid": "eece0fec-0c3c-4056-8a54-904d42a2d16c",
+      "akari_invitees": [
+        "atsushi.taketsuji@akariinc.co.jp",
+        "kawee.sinsomboon@akariinc.co.jp",
+        "shuto.tsuchiya@akariinc.co.jp",
+        "keigo.iwakuma_akariinc.co.jp#ext#@fjt2.onmicrosoft.com"
+      ],
+      "utterances": 580
+    }
+  ]
+}
